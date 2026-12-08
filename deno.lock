@@ -16,7 +16,7 @@
     "jsr:@std/testing@*": "1.0.15",
     "npm:@commitlint/cli@^21.2.4": "21.2.4",
     "npm:@commitlint/config-conventional@^21.2.4": "21.2.4",
-    "npm:@commitlint/types@^21.2.3": "21.2.3",
+    "npm:@commitlint/types@^21.3.0": "21.3.0",
     "npm:@johngw/error@^2.2.2": "2.2.2",
     "npm:@johngw/fs@^3.0.1": "3.0.1",
     "npm:@types/express@^5.0.6": "5.0.6",
@@ -219,8 +219,8 @@
         "escalade"
       ]
     },
-    "@commitlint/types@21.2.3": {
-      "integrity": "sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==",
+    "@commitlint/types@21.3.0": {
+      "integrity": "sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==",
       "dependencies": [
         "conventional-commits-parser",
         "picocolors"
@@ -2110,7 +2110,7 @@
     "dependencies": [
       "npm:@commitlint/cli@^21.2.4",
       "npm:@commitlint/config-conventional@^21.2.4",
-      "npm:@commitlint/types@^21.2.3",
+      "npm:@commitlint/types@^21.3.0",
       "npm:lint-staged@^17.6.2"
     ],
     "members": {
