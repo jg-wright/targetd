@@ -14,9 +14,9 @@
     "jsr:@std/path@1": "1.1.2",
     "jsr:@std/path@^1.1.1": "1.1.2",
     "jsr:@std/testing@*": "1.0.15",
-    "npm:@commitlint/cli@^21.2.4": "21.2.4",
-    "npm:@commitlint/config-conventional@^21.2.4": "21.2.4",
-    "npm:@commitlint/types@^21.2.3": "21.2.3",
+    "npm:@commitlint/cli@^21.3.0": "21.3.0",
+    "npm:@commitlint/config-conventional@^21.2.4": "21.3.0",
+    "npm:@commitlint/types@^21.2.3": "21.3.0",
     "npm:@johngw/error@^2.2.2": "2.2.2",
     "npm:@johngw/fs@^3.0.1": "3.0.1",
     "npm:@types/express@^5.0.6": "5.0.6",
@@ -96,8 +96,8 @@
     "@babel/helper-validator-identifier@7.28.5": {
       "integrity": "sha512-qSs4ifwzKJSV39ucNjsvc6WVHs6b7S03sOh2OcHF9UHfVPqWWALUsNUVzhSBiItjRZoLHx7nIarVjqKVusUZ1Q=="
     },
-    "@commitlint/cli@21.2.4": {
-      "integrity": "sha512-g3M/wrQdElqGH5vROIeL2QiYIxrzqUkhCgsDyDlWfKEyQdCt10OyMB28W2cJtpZ+VNGMvmaN923infr1hOfyrg==",
+    "@commitlint/cli@21.3.0": {
+      "integrity": "sha512-64hJOwbVJJHG22QtHtJyyvksh9cvNN8fS6LhazEayjaR0vY20uug9RL5wMqyA7FV5sqfXC5PunyPMsxHqATRPA==",
       "dependencies": [
         "@commitlint/config-conventional",
         "@commitlint/format",
@@ -110,22 +110,22 @@
       ],
       "bin": true
     },
-    "@commitlint/config-conventional@21.2.4": {
-      "integrity": "sha512-IRldtwgNmR0SySR7wizFbhRmq45lPt6H3XCNTMyVN7jrPLgi8JlTRR6Eg1HLWUQt9P1Lh3k6eY25ilDa47EE6w==",
+    "@commitlint/config-conventional@21.3.0": {
+      "integrity": "sha512-jWTouDSbhDqlJyJCN3RW0v7nxhU28MsUb5Gsrp8An6W4Xqa3GkrvjMdRbnoVX7S8oVgHy12p8Pmq2r8PCPOQ7w==",
       "dependencies": [
         "@commitlint/types",
         "conventional-changelog-conventionalcommits@10.2.1"
       ]
     },
-    "@commitlint/config-validator@21.2.3": {
-      "integrity": "sha512-JQ13v0GafSM4fBYX8UowSy++07Was20auq0NcTdnzSEq6/05Cq5GBUMIfKkqjzyBwC9sJFmPpKWgLLhH7cygkw==",
+    "@commitlint/config-validator@21.3.0": {
+      "integrity": "sha512-7xpkUIhTOrkZAZ89Qdflb3FuZNFe1wFLF17qqxCUJUtw6X6jLZk1ziIj+fzAeW64KaMW/T5MHHa/KaQCoCghqw==",
       "dependencies": [
         "@commitlint/types",
         "ajv"
       ]
     },
-    "@commitlint/ensure@21.2.4": {
-      "integrity": "sha512-woLOLV4pBMUBLyr5+MDM3WSG1r+eb2DObkysFSDxqyDUE4c6hZUOrpebJb2f8XcP3zKGJLb8H5w2suERVGI+Ag==",
+    "@commitlint/ensure@21.3.0": {
+      "integrity": "sha512-quMTkkqv/ESih+faPbSBW9guBEmSDXfJMtTYTQvV3iz5leLO6Wqes8q5N6TtLkF113pO9zu1soW09BdbTskcnQ==",
       "dependencies": [
         "@commitlint/types",
         "es-toolkit"
@@ -134,22 +134,22 @@
     "@commitlint/execute-rule@21.0.1": {
       "integrity": "sha512-RifH+FmImozKBE6mozhF4K3r2RRKP7SMi/Q/zLCmExtp5e05lhHOUYqGBlFBAGNHaZxU/WYw1XuugYK9jQzqnA=="
     },
-    "@commitlint/format@21.2.3": {
-      "integrity": "sha512-KKwCjXYqA8r295uhLnulDXL9yekdXmj2yp2Q0XsBPhxQ2iPuvRE8F43j7g7yexo69wTdmUQmFz15jpderluzUQ==",
+    "@commitlint/format@21.3.0": {
+      "integrity": "sha512-iY/pqG9e+cgJoxN02oai+2iDzmCODrSOVn/C/ggDiEtUBRu+8jU+tvRz3ola+w7RNIPp9JPJNInQAkX77r9MiQ==",
       "dependencies": [
         "@commitlint/types",
         "picocolors"
       ]
     },
-    "@commitlint/is-ignored@21.2.3": {
-      "integrity": "sha512-Ng4nRj/LBAOvc+GQu7bsFW4/fL89LvZ14OOC/ERLbUpnG6QBwWRzY/1oXGwPs3C8YHWjJObin4kLYo2YeEn70w==",
+    "@commitlint/is-ignored@21.3.0": {
+      "integrity": "sha512-YF13lm57pxSN++LklBZmrAMOPAJSm/jNm3ictyRoFw2Zro7d9cMRttQ4pLKPE+UVHzbUCq+hVrZKtH9hGKG9gw==",
       "dependencies": [
         "@commitlint/types",
         "semver@7.7.4"
       ]
     },
-    "@commitlint/lint@21.2.4": {
-      "integrity": "sha512-HR8SGl1oEGfi/cqyBipanVY0a9CfEzIcJjPC37t7oQedaUUngw3d5E17g5Cfr2S3p6KsZM7UOHFq5fXHLRh7DQ==",
+    "@commitlint/lint@21.3.0": {
+      "integrity": "sha512-SyuGd4clg7My/Z6+OKDIh9vYlwTjTGlePKkDp92pU28EE80WVnzShZCmjD00mMGMWkFB+LdzNFm+eX31+CPHaw==",
       "dependencies": [
         "@commitlint/is-ignored",
         "@commitlint/parse",
@@ -157,8 +157,8 @@
         "@commitlint/types"
       ]
     },
-    "@commitlint/load@21.2.4": {
-      "integrity": "sha512-Gi+aAW9nL8XPgvg8kIO0gZOw1/ePvpDLkv1bm8tj0RqenhNtCzk0frtctJhl41uIAP7OSx9bgQ6HCOa9En4g2Q==",
+    "@commitlint/load@21.3.0": {
+      "integrity": "sha512-1TBooVkFOEvvyf9cxpNTC9iBxtc6lPjzRjVVyaGywLjaRIdlUgeEZwxaSFCKGl2Vu35uAnO4eoeaCkfF8QXjpg==",
       "dependencies": [
         "@commitlint/config-validator",
         "@commitlint/execute-rule",
@@ -174,16 +174,16 @@
     "@commitlint/message@21.2.0": {
       "integrity": "sha512-YxGoiXD/HXNXLJPrQwE5poXa+XH0CBEm+mdvbHQP0g6MV/dmJyUFCzPNzZbxL93GvZ70TmtTK0Z0/IBpAqHv8g=="
     },
-    "@commitlint/parse@21.2.3": {
-      "integrity": "sha512-Jt61QpF1xA88damCELe8I0FlDZPSpXNc8IhN7z5kZ0EcDYPjdZ+ZHPvsSXl69r2MIlLnNKeHhOn2cmVpziFE9w==",
+    "@commitlint/parse@21.3.0": {
+      "integrity": "sha512-y1gy51vLPxfpagSDZfHqOfkpbHZBFKYk6PIe2uN7Qc+rxOpTAp1NstQSjbJ8DxiMkfeMtlCMuGC1QOf+HGVdEQ==",
       "dependencies": [
         "@commitlint/types",
         "conventional-changelog-angular",
         "conventional-commits-parser"
       ]
     },
-    "@commitlint/read@21.2.3": {
-      "integrity": "sha512-szAepuLA1vTTr7fuudEg7jYyVHudf+FH+vptU91bhxE1WnE8TKrfTAi44HVllz8XpI8Pvp4GjR/iP5Nshgh+og==",
+    "@commitlint/read@21.3.0": {
+      "integrity": "sha512-lEmt2O8RQ9ywSmAI+HW/VbOXBmz+0KuVFhr38eqcr/bWRySTUu7kE6w/K370KPDlTHlv4XMYSaRp/n5WXt9soQ==",
       "dependencies": [
         "@commitlint/top-level",
         "@commitlint/types",
@@ -191,8 +191,8 @@
         "tinyexec"
       ]
     },
-    "@commitlint/resolve-extends@21.2.3": {
-      "integrity": "sha512-bqJdmAtXgAQel+l02uIsF7rHgKgx1AGZdGBjam7uK4XW54ZAQtB6XAIUXezYprQiCcRMpBh4fHs5JodXK4mVZA==",
+    "@commitlint/resolve-extends@21.3.0": {
+      "integrity": "sha512-YTRgtoB/0fLGK5lL1zN8RKe9PsKoh79qCnXUjocKhlbkLR16vwYLtkdWUFhj+UA4vQPEmJI4U1nJJHwlijUxIg==",
       "dependencies": [
         "@commitlint/config-validator",
         "@commitlint/types",
@@ -201,8 +201,8 @@
         "resolve-from@5.0.0"
       ]
     },
-    "@commitlint/rules@21.2.4": {
-      "integrity": "sha512-wranK/aevXs/WiW4N3orQlXY4sU2pQWjRSjN7I3TsZmP146Rr4CpsG38lpyqVcbNfMgvUVGy7ffYm7nCziTUwg==",
+    "@commitlint/rules@21.3.0": {
+      "integrity": "sha512-xq6eQIazhsJRvfXygKbrhDL0zlHQa0tfHtPW1t7+8LEAVMQ6ALpXdqUjvWWzwNUr0ydt0aCqSO1o+Dqa7f7pKA==",
       "dependencies": [
         "@commitlint/ensure",
         "@commitlint/message",
@@ -219,8 +219,8 @@
         "escalade"
       ]
     },
-    "@commitlint/types@21.2.3": {
-      "integrity": "sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==",
+    "@commitlint/types@21.3.0": {
+      "integrity": "sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==",
       "dependencies": [
         "conventional-commits-parser",
         "picocolors"
@@ -1027,8 +1027,8 @@
         "hasown"
       ]
     },
-    "es-toolkit@1.53.0": {
-      "integrity": "sha512-3+AYXp9fmJ/UhHBMYj2/U+RaUouMD90SzoItyDOB2Za7W6dB7fQApFGnZPl2MF6K8/Tv1koh1JyirSx/kju6Pw=="
+    "es-toolkit@1.53.2": {
+      "integrity": "sha512-iUqZ+NlwH4jUgRmXZUxFBsV/9762TQEa1O4IXLFBmDEjVHScBytKuseX23I0+v9ShZ5MYxEx6WKNzm6IPnex8g=="
     },
     "escalade@3.2.0": {
       "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA=="
@@ -2108,7 +2108,7 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@commitlint/cli@^21.2.4",
+      "npm:@commitlint/cli@^21.3.0",
       "npm:@commitlint/config-conventional@^21.2.4",
       "npm:@commitlint/types@^21.2.3",
       "npm:lint-staged@^17.6.2"
